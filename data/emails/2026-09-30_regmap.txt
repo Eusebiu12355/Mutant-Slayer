@@ -1,0 +1,16 @@
+From: Radu Petrescu
+To: Ioana Marin
+Date: Tue, 30 Sep 2026 17:42
+Subject: Re: TMR register map for the test generator
+
+Ioana,
+
+the export from the xlsx is attached (TMR_regs_export.csv). Two things:
+1) PRESCALE appears twice, I didn't delete the old line - take the newer one.
+2) The access column is a bit free-form, people typed what they wanted (R/W, rw, RW...). Same meaning.
+
+For the drops: I sent them as they came from the nightly, names are the git short hashes. RC is the one
+we want to tag. The others are experiments from me and Andrei, some are bad on purpose (Andrei's mutation
+experiment last spring) but I don't remember which ones. The CHANGELOG is from memory.
+
+Radu

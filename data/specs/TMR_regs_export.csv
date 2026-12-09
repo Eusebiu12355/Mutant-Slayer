@@ -1,0 +1,20 @@
+Reg,Addr,Field,Bits,Access,Reset,Description,Last edited,Notes
+CTRL,0x00,EN,[0],RW,0,Starts the counter when 1.,2026-06-17,
+,,PERIODIC,[1],R/W,0,Reloads LOAD after expiry when 1.,2026-05-27,
+,,PRESCALE_EN,[2],RW,0x0,Divides the input clock by PRESCALE.DIV+1 when 1.,2026-04-24,
+LOAD,0x04,VALUE,[31:0],rw,0x0000FFFF,Start value of the down-counter.,2026-09-12,
+COUNT,0x08,VALUE,[31:0],read-only,0,Current counter value.,2026-08-15,
+PRESCALE,0x0C,DIV,[7:0],R/W,0x7,Clock divider minus one.,2026-05-07,reverted after review
+PRESCALE,0x0C,DIV,[7:0],R/W,3,Clock divider minus one.,2026-03-20,SW request: div by 4 (Radu)
+STATUS,0x10,IDLE,[0],RO,0x1,1 when the counter is stopped.,2026-09-22,
+,,OVF,[1],RO,0,1 when the counter wrapped.,2026-03-10,
+IRQ_EN,0x14,EXPIRE,[0],rw,0x00000000,Enables the expiry interrupt.,2026-08-24,
+,,OVF,[1],rw,0x00000000,Enables the overflow interrupt.,2026-08-20,
+IRQ_STAT,0x18,EXPIRE,[0],R/W1C,0x0,Set when the counter reaches zero.,2026-05-16,
+,,OVF,[1],RW1C,0x0,Set when the counter wraps.,2026-04-20,
+SCRATCH,0x1C,DATA,[31:0],rw,0,Free for software.,2026-09-22,
+ID,0x20,VALUE,[31:0],RO,1414353409,Block identifier 'TMR' rev 1.,2026-03-22,
+VERSION,0x24,MINOR,[15:0],R,0x2,Minor version.,2026-07-13,
+,,MAJOR,[31:16],R,0x1,Major version.,2026-07-23,
+,,,,,,,,
+TOTAL,10 regs,,,,,,,exported from TMR_regs_v0.9.xlsx

@@ -1,0 +1,10 @@
+target,local_checks,local_errors,eda_checks,eda_errors,status
+rtl,512,0,512,0,MATCH
+rev_1459678,512,2,512,2,MATCH
+rev_3fa318c,512,5,512,5,MATCH
+rev_62c7078,512,1,512,1,MATCH
+rev_7b9d8c5,512,0,512,0,MATCH
+rev_7d205c8,512,1,512,1,MATCH
+rev_b6ed755,512,1,512,1,MATCH
+rev_c68f228,512,4,512,4,MATCH
+rev_fc8426c,512,0,512,0,MATCH

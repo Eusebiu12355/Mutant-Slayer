@@ -1,0 +1,9 @@
+drop,simulator,verdict,checks,failure_count,checks_failed,log_path
+rev_1459678,ModelSim,FAIL,512,2,LOAD partial | LOAD hold,logs/rev_1459678.log
+rev_3fa318c,ModelSim,FAIL,512,5,RESET VERSION R | RESET VERSION | VERSION B | RO VERSION R | RO VERSION,logs/rev_3fa318c.log
+rev_62c7078,ModelSim,FAIL,512,1,RESET PRESCALE,logs/rev_62c7078.log
+rev_7b9d8c5,ModelSim,PASS,512,0,,logs/rev_7b9d8c5.log
+rev_7d205c8,ModelSim,FAIL,512,1,IRQ masked,logs/rev_7d205c8.log
+rev_b6ed755,ModelSim,FAIL,512,1,HOLE B,logs/rev_b6ed755.log
+rev_c68f228,ModelSim,FAIL,512,4,W1C IRQ_STAT | W1C zero | IRQ_STAT final | IRQ cleared,logs/rev_c68f228.log
+rev_fc8426c,ModelSim,PASS,512,0,,logs/rev_fc8426c.log

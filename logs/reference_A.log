@@ -1,0 +1,22 @@
+Simulator: ModelSim
+PASS 1 CTRL AW/W ready
+PASS 2 CTRL B
+PASS 3 CTRL reserved AR ready
+PASS 4 CTRL reserved R
+PASS 5 CTRL reserved
+READ CTRL reserved t=50 ns addr=00 data=00000007 resp=00
+PASS 6 LOAD AW/W ready
+PASS 7 LOAD B
+PASS 8 LOAD AW/W ready
+PASS 9 LOAD B
+PASS 10 LOAD partial AR ready
+PASS 11 LOAD partial R
+PASS 12 LOAD partial
+READ LOAD partial t=110 ns addr=04 data=11bb33dd resp=00
+PASS 13 LOAD AW/W ready
+PASS 14 LOAD B
+PASS 15 LOAD hold AR ready
+PASS 16 LOAD hold R
+PASS 17 LOAD hold
+READ LOAD hold t=150 ns addr=04 data=11bb33dd resp=00
+RESULT checks=17 errors=0
